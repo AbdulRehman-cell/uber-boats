@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>uber-boats | Book Your Uber Boat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="sticky-nav" role="banner">
+    <nav class="container nav-container" aria-label="Primary navigation">
+      <a href="index.html" class="logo" aria-label="uber-boats - Home">uber-boats</a>
+      <button class="nav-toggle" aria-controls="primary-menu" aria-expanded="false" aria-label="Toggle menu">
+        <span class="hamburger"></span>
+      </button>
+      <ul id="primary-menu" class="nav-menu">
+        <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+        <li><a href="booking.html" class="nav-link">Book a Boat</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-content container">
+        <h1 class="hero-title">Get on Board with uber-boats</h1>
+        <p class="hero-subtitle">Book your private boat rides effortlessly and enjoy unparalleled water journeys.</p>
+        <a href="booking.html" class="btn-primary">Book a Boat Now</a>
+      </div>
+      <div class="hero-image">
+        <img src="https://picsum.photos/800/500?random=10" alt="Boat cruising on calm water at sunset" />
+      </div>
+    </section>
+
+    <section class="features container" aria-label="Features">
+      <article class="feature-card" tabindex="0">
+        <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linejoin="round" stroke-linecap="round" d="M12 30h40l-8 12H20l-8-12zM32 4v44"/></svg>
+        <h2 class="feature-title">Seamless Booking</h2>
+        <p>Reserve your boat in just a few clicks through our easy-to-use platform.</p>
+      </article>
+
+      <article class="feature-card" tabindex="0">
+        <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="32" cy="32" r="14" stroke-linejoin="round" stroke-linecap="round"/><path d="M32 18v28M18 32h28" stroke-linejoin="round" stroke-linecap="round"/></svg>
+        <h2 class="feature-title">Flexible Routes</h2>
+        <p>Choose from various scenic routes or create your own water adventure.</p>
+      </article>
+
+      <article class="feature-card" tabindex="0">
+        <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 50h60M18 30a8 8 0 0116 0v10H18v-10zM14 50l-4-20h40l-4 20" stroke-linejoin="round" stroke-linecap="round"/></svg>
+        <h2 class="feature-title">Safety First</h2>
+        <p>Our captains are certified, ensuring safe and comfortable rides every time.</p>
+      </article>
+    </section>
+
+    <section class="testimonials container" aria-label="Customer testimonials">
+      <h2 class="section-title">What Our Customers Say</h2>
+      <div class="testimonial-slider" role="region" aria-live="polite" aria-atomic="true">
+        <div class="testimonial active" tabindex="0">
+          <p>“Booking with uber-boats made our weekend getaway unforgettable. The boat was spotless and the captain friendly!”</p>
+          <footer>– Sarah K.</footer>
+        </div>
+        <div class="testimonial" tabindex="0">
+          <p>“Fast, easy, and flexible. I loved choosing my preferred route and enjoying the sunset on the water.”</p>
+          <footer>– David M.</footer>
+        </div>
+        <div class="testimonial" tabindex="0">
+          <p>“Safety was my top concern but uber-boats exceeded my expectations. Highly recommend for family outings.”</p>
+          <footer>– Priya S.</footer>
+        </div>
+      </div>
+      <div class="testimonial-controls">
+        <button class="prev-testimonial" aria-label="Previous testimonial">&larr;</button>
+        <button class="next-testimonial" aria-label="Next testimonial">&rarr;</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-content">
+      <p>&copy; 2024 uber-boats. All rights reserved.</p>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="booking.html">Book a Boat</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

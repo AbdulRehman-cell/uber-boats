@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>uber-boats | Book a Boat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="sticky-nav" role="banner">
+    <nav class="container nav-container" aria-label="Primary navigation">
+      <a href="index.html" class="logo" aria-label="uber-boats - Home">uber-boats</a>
+      <button class="nav-toggle" aria-controls="primary-menu" aria-expanded="false" aria-label="Toggle menu">
+        <span class="hamburger"></span>
+      </button>
+      <ul id="primary-menu" class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="booking.html" class="nav-link active" aria-current="page">Book a Boat</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="booking-section container">
+      <h1 class="section-title">Book Your Uber Boat</h1>
+      <form id="booking-form" novalidate>
+        <fieldset>
+          <legend>Personal Information</legend>
+          <label for="fullName">Full Name<span aria-hidden="true">*</span></label>
+          <input type="text" name="fullName" id="fullName" required minlength="2" aria-required="true" aria-describedby="name-error" />
+          <span class="error-message" id="name-error" aria-live="polite"></span>
+
+          <label for="email">Email Address<span aria-hidden="true">*</span></label>
+          <input type="email" name="email" id="email" required aria-required="true" aria-describedby="email-error" />
+          <span class="error-message" id="email-error" aria-live="polite"></span>
+
+          <label for="phone">Phone Number<span aria-hidden="true">*</span></label>
+          <input type="tel" name="phone" id="phone" pattern="\+?[0-9\s\-]{7,15}" required aria-required="true" aria-describedby="phone-error" placeholder="+1234567890" />
+          <span class="error-message" id="phone-error" aria-live="polite"></span>
+        </fieldset>
+
+        <fieldset>
+          <legend>Trip Details</legend>
+          <label for="date">Date of Trip<span aria-hidden="true">*</span></label>
+          <input type="date" name="date" id="date" required aria-required="true" aria-describedby="date-error" />
+          <span class="error-message" id="date-error" aria-live="polite"></span>
+
+          <label for="time">Preferred Time<span aria-hidden="true">*</span></label>
+          <input type="time" name="time" id="time" required aria-required="true" aria-describedby="time-error" />
+          <span class="error-message" id="time-error" aria-live="polite"></span>
+
+          <label for="route">Select Route<span aria-hidden="true">*</span></label>
+          <select name="route" id="route" required aria-required="true" aria-describedby="route-error">
+            <option value="" disabled selected>Select a route</option>
+            <option value="scenic-lake">Scenic Lake Tour</option>
+            <option value="city-waterfront">City Waterfront</option>
+            <option value="custom-route">Custom Route</option>
+          </select>
+          <span class="error-message" id="route-error" aria-live="polite"></span>
+
+          <label for="passengers">Number of Passengers<span aria-hidden="true">*</span></label>
+          <input type="number" name="passengers" id="passengers" min="1" max="20" value="1" required aria-required="true" aria-describedby="passengers-error" />
+          <span class="error-message" id="passengers-error" aria-live="polite"></span>
+
+          <label for="notes">Additional Notes (Optional)</label>
+          <textarea name="notes" id="notes" rows="4" placeholder="Share any special requests"></textarea>
+        </fieldset>
+
+        <button type="submit" class="btn-primary">Confirm Booking</button>
+        <div class="form-message" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-content">
+      <p>&copy; 2024 uber-boats. All rights reserved.</p>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="booking.html">Book a Boat</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
